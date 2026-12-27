@@ -12,6 +12,7 @@ The website is in the fruitger areo webring number 144!
 This website,s puropose is to be a reflection of myself and my intrests its themed arround the early 2000s.
 It reflects myself,my ideas,my intrests and most importantly self expression.
 I'm learning C!
+I'm a MASSIVE Fallout 3 and Fallout: New Vegas fan!!
 I personality like my site as it feels like an extention of myself and what i am!
 This uses leizy8499's template "green" it provided a very good base to work on.
 Template creator:https://github.com/leizy8499/
